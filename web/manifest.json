@@ -1,0 +1,9 @@
+{
+  "name": "PustakaKu",
+  "short_name": "PustakaKu",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F6F8FC",
+  "theme_color": "#315A8A",
+  "description": "Katalog buku perpustakaan mini"
+}
